@@ -18,7 +18,7 @@ All these playbooks are available in the `examples` directory.
 === play-user
 
 .Add, delete or change a user
-include::/examples/play-user.yml[]
+include::examples/play-user.yml[]
 
 === play-group
 

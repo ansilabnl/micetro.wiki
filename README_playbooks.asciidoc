@@ -23,79 +23,49 @@ include::examples/play-user.yml[]
 === play-group
 
 .Add, delete or change a group
-[source,yaml]
-----
-include::/examples/play-group.yml[]
-----
+include::examples/play-group.yml[]
 
 === play-role
 
 .Add, delete or change a role
-[source,yaml]
-----
-include::/examples/play-role.yml[]
-----
+include::examples/play-role.yml[]
 
 === play-props
 
 .Add, delete or change custom properties on assets
-[source,yaml]
-----
-include::/examples/play-props.yml[]
-----
+include::examples/play-props.yml[]
 
 === play-claimip
 
 .Claim IP addresses in one or more ranges
-[source,yaml]
-----
-include::/examples/play-claimip.yml[]
-----
+include::examples/play-claimip.yml[]
 
 === play-dhcp
 
 .Make and release DHCP reservations
-[source,yaml]
-----
 include::/examples/play-dhcp.yml[]
-----
 
 === play-zone
 
 .Add, delete or change a DNS zone
-[source,yaml]
-----
-include::/examples/play-zone.yml[]
-----
+include::examples/play-zone.yml[]
 
 === play-dnsrecord
 
 .Add and change a DNS record
-[source,yaml]
-----
-include::/examples/play-dnsrecord.yml[]
-----
+include::examples/play-dnsrecord.yml[]
 
 === play-freeip
 
 .Find free IP addresses in a range or ranges
-[source,yaml]
-----
-include::/examples/play-freeip.yml[]
-----
+include::examples/play-freeip.yml[]
 
 === play-ipinfo
 
 .Collect a lot of info concerning an IP address
-[source,yaml]
-----
-include::/examples/play-ipinfo.yml[]
-----
+include::examples/play-ipinfo.yml[]
 
 === play_it_all
 
 .Example of a playbook that combines functionality
-[source,yaml]
-----
-include::/examples/play_it_all.yml[]
-----
+include::examples/play_it_all.yml[]
